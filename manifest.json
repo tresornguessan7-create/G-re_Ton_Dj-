@@ -1,0 +1,16 @@
+{
+  "name": "MonBudget CI",
+  "short_name": "MonBudget",
+  "description": "Gérez votre budget mensuel en FCFA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF1F7",
+  "theme_color": "#1B3A52",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
